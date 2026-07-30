@@ -147,6 +147,7 @@ cc_library {
         "-Wno-implicit-fallthrough",
         "-Wno-missing-field-initializers",
         "-Wno-unused-parameter",
+        "-Wno-array-bounds",
     ],
 }
 
@@ -250,6 +251,7 @@ cc_library {
         "-Wno-implicit-fallthrough",
         "-Wno-missing-field-initializers",
         "-Wno-unused-parameter",
+        "-Wno-array-bounds",
     ],
 
     afdo: true,
